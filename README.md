@@ -1,6 +1,20 @@
-# React + Vite
+# Qalib
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Qalib is a React/Vite frontend for the Entrepreneurial Quotient and
+Profiling System.
+
+## Reviewer documentation
+
+See the [student review guide](./REVIEW_GUIDE.md) for:
+
+- Student account provisioning steps.
+- A complete signed-in review workflow.
+- Available student routes and expected results.
+- The reserved black photo placeholder and replacement note.
+
+## Development
+
+This project uses Vite with HMR and ESLint rules.
 
 Currently, two official plugins are available:
 
