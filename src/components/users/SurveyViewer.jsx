@@ -40,7 +40,7 @@ const CustomMessageModal = ({ message, type, onClose }) => {
   );
 };
 
-const API_ENDPOINT = "https://qalib.cloud/api/get-survey";
+const API_ENDPOINT = "https://qalib.cloud/api/user-survey";
 
 const SurveyViewer = () => {
   const [surveyData, setSurveyData] = useState(null);

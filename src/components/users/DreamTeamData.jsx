@@ -44,7 +44,7 @@ const DreamTeamData = () => {
     }
 
     try {
-      const res = await fetch("https://qalib.cloud/api/update-profile", {
+      const res = await fetch("https://qalib.cloud/api/update-survey", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
