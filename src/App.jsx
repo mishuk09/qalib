@@ -1,11 +1,9 @@
 import { Route, Routes } from "react-router-dom";
-import AdminHome from "./components/Home/AdminHome";
-import Offer from "./components/Offer/Offer";
 import BigFive from "./components/users/BigFive";
 import BigFiveData from "./components/users/BigFiveData";
 import DreamTeam from "./components/users/Dreamteam";
 import DreamTeamData from "./components/users/DreamTeamData";
-import MyCohort from "./components/users/Mycohort";
+import MyCohort from "./components/users/MyCohort";
 import MyConnection from "./components/users/Myconnection";
 import ProfileCard from "./components/users/ProfileCard";
 import Qeqprofile from "./components/users/Qeqprofile";
@@ -15,13 +13,11 @@ import SurveyViewer from "./components/users/SurveyViewer";
 import UserByEmail from "./components/users/UserByEmail";
 import Dashboard from "./pages/Dashboard";
 import Home from "./pages/Home";
-import Layout from "./pages/Home/Layout";
 import LoginForm from "./pages/LoginForm ";
 import Navbar from "./pages/Navbar";
 import RegisterForm from "./pages/RegisterForm";
 import ResetPassword from "./pages/ResetPassword";
 import Resources from "./pages/Resources";
-import AdminProtectedRoute from "./utills/AdminProtectedRoute";
 import ProtectedRoute from "./utills/ProtectedRoute";
 import ProfileMatchingPage from "./components/users/RunPso/ProfileMatchingPage";
 import QalibAllUsers from "./components/users/Qalib-all-Users";
@@ -37,14 +33,14 @@ function App() {
 
         <Route path="/user-register" element={<RegisterForm />} />
         {/* <Route path="/profile" element={<ProfileCard />} /> */}
-        <Route path="/qeq-profile" element={<QeqprofileOriginal />} />
-        <Route path="/qeq-profile-original" element={<Qeqprofile />} />
-        <Route path="/dream-team" element={<DreamTeam />} />
+        <Route path="/qeq-profile" element={<ProtectedRoute element={QeqprofileOriginal} />} />
+        <Route path="/qeq-profile-original" element={<ProtectedRoute element={Qeqprofile} />} />
+        <Route path="/dream-team" element={<ProtectedRoute element={DreamTeam} />} />
 
-        <Route path="/survey-form" element={<SurveyForm />} />
-        <Route path="/dream-team-add" element={<DreamTeamData />} />
-        <Route path="/big-five-profile" element={<BigFive />} />
-        <Route path="/big-five-add" element={<BigFiveData />} />
+        <Route path="/survey-form" element={<ProtectedRoute element={SurveyForm} />} />
+        <Route path="/dream-team-add" element={<ProtectedRoute element={DreamTeamData} />} />
+        <Route path="/big-five-profile" element={<ProtectedRoute element={BigFive} />} />
+        <Route path="/big-five-add" element={<ProtectedRoute element={BigFiveData} />} />
         <Route path="/survey" element={<SurveyViewer />} />
         <Route path="/resources" element={<Resources />} />
 
@@ -60,13 +56,6 @@ function App() {
           path="/post-up"
           element={<ProtectedRoute element={Dashboard} />}
         /> */}
-
-        {/* admin route */}
-
-        <Route path="/layout" element={<AdminProtectedRoute element={Layout} />} />
-        <Route path="/adminhome" element={<AdminProtectedRoute element={AdminHome} />} />
-
-        <Route path="/offer" element={<Offer />} />
       </Routes>
     </>
   );

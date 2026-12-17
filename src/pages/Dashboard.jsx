@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import MiniLoading from "../utills/miniLoading";
+import MiniLoading from "../utills/MiniLoading";
 import useUserData from "../utills/useUserData";
 
 import { Library, Star, Users, UsersRound } from "lucide-react";

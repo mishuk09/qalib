@@ -11,7 +11,7 @@ import {
   UsersRound,
 } from "lucide-react";
 import { useState } from "react";
-import MiniLoading from "./miniLoading";
+import MiniLoading from "./MiniLoading";
 import useUserData from "./useUserData";
 
 const Sidebar = () => {

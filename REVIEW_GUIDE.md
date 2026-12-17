@@ -161,7 +161,6 @@ Test the sidebar links one at a time:
   screenshot, or this guide.
 - The student flow uses the live API. Avoid destructive actions unless the
   step explicitly calls for testing them on test data.
-- Admin routes (`/layout` and `/adminhome`) are outside the student review.
 - If a request fails, capture the browser-visible message and the route being
   tested; do not expose authorization headers or response secrets.
 - Record each result as **Pass**, **Fail**, or **Blocked**, with the route and

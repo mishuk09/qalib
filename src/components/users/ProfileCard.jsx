@@ -4,7 +4,7 @@ import { FaCamera } from "react-icons/fa";
 import Feed from "../../pages/Post/Feed";
 import ProfileQue from "../../ProfileQue";
 import { uploadToCloudinary } from "../../utills/cloudinaryUpload";
-import MiniLoading from "../../utills/miniLoading";
+import MiniLoading from "../../utills/MiniLoading";
 import QuickLinks from "../../utills/QuickLinks";
 import useUserData from "../../utills/useUserData";
 import BehaviorQuestion from "./BehaviorQuestion";
